@@ -43,8 +43,8 @@ importers:
         specifier: 0.8.1
         version: 0.8.1(prettier@3.10.3)
       proto-tailwindcss-clrs:
-        specifier: 0.0.595
-        version: 0.0.595
+        specifier: 0.0.596
+        version: 0.0.596
       tailwindcss:
         specifier: 4.3.5
         version: 4.3.5
@@ -2089,8 +2089,8 @@ packages:
     resolution: {integrity: sha512-FFw039TmrBqFK8ma/7OL3sDz/VytdtJr044/QUJtH0wK9lb9jLq9tJyIxUwtQJHwar2BqtiA4iCWSwo9JLkzFg==}
     engines: {node: '>=6'}
 
-  proto-tailwindcss-clrs@0.0.595:
-    resolution: {integrity: sha512-sBSXzrZg22tjGuiQic6hnVk65AlCLwL4cgGUNrdtZ/1BGVyn3elORYVmjJdHVHRkmgGsASQbangudRnqUKvd+w==}
+  proto-tailwindcss-clrs@0.0.596:
+    resolution: {integrity: sha512-toS+j8FN/rqSbCP3LiRtJbSgR94GnXdXGHFkvStQ+rp0lzf72CD5wsxKQfefalkwxONIkXNYzhXeYhFgyrT+7Q==}
     engines: {node: '>=18'}
 
   punycode@2.3.1:
@@ -4674,7 +4674,7 @@ snapshots:
 
   pretty-bytes@5.6.0: {}
 
-  proto-tailwindcss-clrs@0.0.595: {}
+  proto-tailwindcss-clrs@0.0.596: {}
 
   punycode@2.3.1: {}
 
