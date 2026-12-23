@@ -8,4 +8,5 @@ allowBuilds:
   'proto-tailwindcss-clrs': true
 
 minimumReleaseAgeExclude:
+  - '@stencil/core@4.45.8'
   - proto-tailwindcss-clrs@0.0.603
